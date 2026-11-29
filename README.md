@@ -20,3 +20,6 @@ This project focuses on the design of a Printed Circuit Board (PCB) for a Power 
 
 ## Project Status
 PCB design documentation available. 
+## PCB Layout
+
+![Power Failure Alarm PCB](Screenshot%20(5).png)
